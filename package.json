@@ -5,7 +5,7 @@
   "readmeFilename": "README.md",
   "homepage": "https://github.com/Diokuz/baron",
   "scripts": {
-    "start": "gulp build"
+    "start": "node init && gulp build"
   },
   "authors": [
     "Dmitry Kuznecov <@Diokuz>"
